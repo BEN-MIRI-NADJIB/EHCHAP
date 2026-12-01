@@ -1,5 +1,4 @@
 import * as THREE from "three";
-alert("V2 CHARGÉE !");
 import { PointerLockControls } from "three/addons/controls/PointerLockControls.js";
 
 // =====================================================
