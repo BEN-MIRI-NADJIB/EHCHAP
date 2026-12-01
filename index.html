@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escape School</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="startScreen">
+  <h1>ESCAPE SCHOOL</h1>
+  <p>Explore l'école</p>
+  <button id="startButton">ENTRER DANS L'ÉCOLE</button>
+
+  <div class="controls">
+    ZQSD / WASD = marcher<br>
+    Souris = regarder<br>
+    Échap = libérer la souris
+  </div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.181.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.181.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module" src="game.js"></script>
+
+</body>
+</html>
